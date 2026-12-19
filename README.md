@@ -49,6 +49,3 @@ Only test targets you own or have explicit permission to assess (such as DVWA or
 - Apply least-privilege database credentials.
 - Disable verbose SQL error output in production.
 
-## Internship Submission
-- Repository naming format: `Syntecxhub_Project_Name`
-- Share progress on LinkedIn mentioning `@Syntecxhub` and submit via the official internship form[cite: 4, 7].

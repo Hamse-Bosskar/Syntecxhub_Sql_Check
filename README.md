@@ -23,7 +23,7 @@ pip install requests
 1. Start your local lab environment (e.g., XAMPP/Apache or a DVWA container) and confirm the page loads in your browser.
 2. Run the script:
    ```bash
-   python simple_sqli_check.py
+   python Syntecxhub_Sql_Check.py
    ```
 3. Provide the prompts when asked:
    - **Target URL:** `http://127.0.0.1/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit`

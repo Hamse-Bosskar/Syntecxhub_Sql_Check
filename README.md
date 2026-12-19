@@ -1,4 +1,4 @@
-# Syntecxhub_Sql_Check
+
 # Syntecxhub — SQL Injection Scanner (`Syntecxhub_Sql_Check.py`)
 
 A lightweight Python script for **CyberSecurity Task 3 — Project 1** that sends non-destructive diagnostic probes to authorized web inputs, checks responses for common SQL error indicators, applies request pacing, and logs results to `sqli_results.csv`[cite: 4, 5].
